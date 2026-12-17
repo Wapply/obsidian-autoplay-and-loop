@@ -1,7 +1,7 @@
 {
 	"id": "autoplay-and-loop",
-	"name": "Autoplay & Loop",
-	"version": "1.0.3",
+	"name": "Autoplay and Loop",
+	"version": "1.0.4",
 	"description": "Autoplay and loop audio and video inside notes.",
 	"author": "Zerkshop & Wapply",
 	"authorUrl": "https://github.com/Wapply",

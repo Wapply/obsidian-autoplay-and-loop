@@ -1,4 +1,4 @@
-# Autoplay & Loop for Obsidian
+# Autoplay and Loop for Obsidian
 
 Automatically play and loop embedded audio and video inside Obsidian notes.
 
